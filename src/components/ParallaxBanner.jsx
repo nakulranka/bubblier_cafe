@@ -34,6 +34,7 @@ export default function ParallaxBanner({ image, quote, author }) {
           alt={author}
           style={{ transform: `translate3d(0, ${offset}px, 0)` }}
           loading="lazy"
+          decoding="async"
         />
       </div>
       <div className="parallax-banner__overlay"></div>

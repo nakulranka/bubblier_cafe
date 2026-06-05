@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 const IMAGES = [
-  '/images/zomato_img_2.png',
-  '/images/zomato_img_3.png',
-  '/images/zomato_img_4.png',
-  '/images/zomato_img_5.png',
-  '/images/zomato_img_6.png',
-  '/images/zomato_img_7.png',
-  '/images/zomato_img_8.png',
-  '/images/zomato_img_9.png',
-  '/images/zomato_img_1.png',
+  '/images/zomato_img_2.webp',
+  '/images/zomato_img_3.webp',
+  '/images/zomato_img_4.webp',
+  '/images/zomato_img_5.webp',
+  '/images/zomato_img_6.webp',
+  '/images/zomato_img_7.webp',
+  '/images/zomato_img_8.webp',
+  '/images/zomato_img_9.webp',
+  '/images/zomato_img_1.webp',
 ];
 
 export default function Hero() {
@@ -36,7 +37,19 @@ export default function Hero() {
         className="hero__bg"
         style={{ transform: `translate3d(0, ${scrollY * 0.35}px, 0)` }}
       >
-        <img src={IMAGES[imgIdx]} alt="Bubblier — Bubble Tea & Café, Jaipur" key={imgIdx} />
+        <AnimatePresence>
+          <motion.img
+            key={imgIdx}
+            src={IMAGES[imgIdx]}
+            alt="Bubblier — Bubble Tea & Café, Jaipur"
+            fetchpriority="high"
+            decoding="async"
+            initial={{ opacity: 0, scale: 1.05 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1.5, ease: "easeInOut" }}
+          />
+        </AnimatePresence>
       </div>
 
       <div className="hero__overlay"></div>

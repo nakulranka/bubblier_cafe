@@ -2,17 +2,17 @@ import React from 'react';
 
 export default function ZomatoImagesGrid() {
   const images = [
-    { num: 1, src: '/images/zomato_img_1.png' },
-    { num: 2, src: '/images/zomato_img_2.png' },
-    { num: 3, src: '/images/zomato_img_3.png' },
-    { num: 4, src: '/images/zomato_img_4.png' },
-    { num: 5, src: '/images/zomato_img_5.png' },
-    { num: 6, src: '/images/zomato_img_6.png' },
-    { num: 7, src: '/images/zomato_img_7.png' },
-    { num: 8, src: '/images/zomato_img_8.png' },
-    { num: 9, src: '/images/zomato_img_9.png' },
-    { num: 10, src: '/images/zomato_img_10.png', label: 'Menu Page 1' },
-    { num: 11, src: '/images/zomato_img_11.png', label: 'Menu Page 2' },
+    { num: 1, src: '/images/zomato_img_1.webp' },
+    { num: 2, src: '/images/zomato_img_2.webp' },
+    { num: 3, src: '/images/zomato_img_3.webp' },
+    { num: 4, src: '/images/zomato_img_4.webp' },
+    { num: 5, src: '/images/zomato_img_5.webp' },
+    { num: 6, src: '/images/zomato_img_6.webp' },
+    { num: 7, src: '/images/zomato_img_7.webp' },
+    { num: 8, src: '/images/zomato_img_8.webp' },
+    { num: 9, src: '/images/zomato_img_9.webp' },
+    { num: 10, src: '/images/zomato_img_10.webp', label: 'Menu Page 1' },
+    { num: 11, src: '/images/zomato_img_11.webp', label: 'Menu Page 2' },
   ];
 
   return (
@@ -31,7 +31,7 @@ export default function ZomatoImagesGrid() {
                 Photo #{img.num} {img.label ? `(${img.label})` : ''}
               </h3>
               <div style={{ width: '100%', height: '220px', overflow: 'hidden', borderRadius: '8px' }}>
-                <img src={img.src} alt={`Zomato ${img.num}`} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={img.src} alt={`Zomato ${img.num}`} style={{ width: '100%', height: '100%', objectFit: 'cover' }} loading="lazy" decoding="async" />
               </div>
               <p style={{ fontSize: '0.8rem', color: 'rgba(255,249,242,0.4)', marginTop: '0.5rem', wordBreak: 'break-all' }}>
                 {img.src}

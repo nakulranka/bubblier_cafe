@@ -13,9 +13,10 @@ export default function About() {
           className={`about__image-wrapper reveal-left ${imgVis ? 'visible' : ''}`}
         >
           <img
-            src="/images/zomato_img_3.png"
+            src="/images/zomato_img_3.webp"
             alt="Bubblier café interior — cozy terrace vibes"
             loading="lazy"
+            decoding="async"
           />
           <div className="about__image-accent"></div>
         </div>

@@ -30,13 +30,13 @@ function App() {
       <Marquee />
       <About />
       <ParallaxBanner
-        image="/images/zomato_img_2.png"
+        image="/images/zomato_img_2.webp"
         quote="Life is too short for bad tea."
         author="bubblier"
       />
       <Gallery />
       <ParallaxBanner
-        image="/images/zomato_img_8.png"
+        image="/images/zomato_img_8.webp"
         quote="Every sip tells a story."
         author="bubblier"
       />

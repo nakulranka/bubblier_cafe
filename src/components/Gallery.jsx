@@ -2,15 +2,15 @@ import { useEffect, useRef, useState, useCallback } from 'react';
 import { useScrollReveal } from '../hooks/useParallax';
 
 const galleryItems = [
-  { src: '/images/zomato_img_2.png', label: 'Terrace Vibes' },
-  { src: '/images/zomato_img_4.png', label: 'Cozy Interiors' },
-  { src: '/images/zomato_img_3.png', label: 'Aesthetic Corners' },
-  { src: '/images/zomato_img_6.png', label: 'Bubble Tea Bar' },
-  { src: '/images/zomato_img_5.png', label: 'Handcrafted Boba' },
-  { src: '/images/zomato_img_7.png', label: 'Fresh Brewed' },
-  { src: '/images/zomato_img_8.png', label: 'Gourmet Delights' },
-  { src: '/images/zomato_img_9.png', label: 'Cafe Ambiance' },
-  { src: '/images/zomato_img_1.png', label: 'Signature Drinks' },
+  { src: '/images/zomato_img_2.webp', label: 'Terrace Vibes' },
+  { src: '/images/zomato_img_4.webp', label: 'Cozy Interiors' },
+  { src: '/images/zomato_img_3.webp', label: 'Aesthetic Corners' },
+  { src: '/images/zomato_img_6.webp', label: 'Bubble Tea Bar' },
+  { src: '/images/zomato_img_5.webp', label: 'Handcrafted Boba' },
+  { src: '/images/zomato_img_7.webp', label: 'Fresh Brewed' },
+  { src: '/images/zomato_img_8.webp', label: 'Gourmet Delights' },
+  { src: '/images/zomato_img_9.webp', label: 'Cafe Ambiance' },
+  { src: '/images/zomato_img_1.webp', label: 'Signature Drinks' },
 ];
 
 function GalleryCard({ item, index, parentVisible }) {
@@ -53,7 +53,7 @@ function GalleryCard({ item, index, parentVisible }) {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <img src={item.src} alt={item.label} loading="lazy" />
+      <img src={item.src} alt={item.label} loading="lazy" decoding="async" />
       <div className="gallery__item-overlay">
         <span className="gallery__item-label">{item.label}</span>
       </div>
