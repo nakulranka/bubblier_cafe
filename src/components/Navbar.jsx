@@ -18,8 +18,8 @@ export default function Navbar({ onMenuOpen }) {
   return (
     <>
       <nav className={`navbar ${scrolled ? 'scrolled' : ''}`} role="navigation" aria-label="Main navigation">
-        <a href="#hero" className="navbar__logo" aria-label="Bubblier — Home">
-          bubblier<span className="dot"></span>
+        <a href="#hero" className="navbar__logo" aria-label="Carbon — Home">
+          CARBON<span className="dot"></span>
         </a>
 
         <div className="navbar__links navbar__links--desktop">

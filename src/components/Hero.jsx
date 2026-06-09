@@ -2,15 +2,10 @@ import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const IMAGES = [
-  '/images/zomato_img_2.webp',
-  '/images/zomato_img_3.webp',
-  '/images/zomato_img_4.webp',
-  '/images/zomato_img_5.webp',
-  '/images/zomato_img_6.webp',
-  '/images/zomato_img_7.webp',
-  '/images/zomato_img_8.webp',
-  '/images/zomato_img_9.webp',
-  '/images/zomato_img_1.webp',
+  '/images/carbon_1.jpg',
+  '/images/carbon_2.jpg',
+  '/images/carbon_3.jpg',
+  '/images/carbon_4.jpg',
 ];
 
 export default function Hero() {
@@ -41,7 +36,7 @@ export default function Hero() {
           <motion.img
             key={imgIdx}
             src={IMAGES[imgIdx]}
-            alt="Bubblier — Bubble Tea & Café, Jaipur"
+            alt="Carbon — Premium Café & Coffee Bar, Jaipur"
             fetchpriority="high"
             decoding="async"
             initial={{ opacity: 0, scale: 1.05 }}
@@ -66,15 +61,15 @@ export default function Hero() {
         className="hero__content"
         style={{ transform: `translate3d(0, ${scrollY * 0.1}px, 0)` }}
       >
-        <div className="hero__tagline">Vaishali Nagar · Jaipur</div>
+        <div className="hero__tagline">C Scheme · Jaipur</div>
 
         <h1 className="hero__title">
-          Sip the<br /><em>Bubble</em> Vibe
+          Fuel Your<br /><em>Carbon</em> Soul
         </h1>
 
         <p className="hero__subtitle">
-          Handcrafted boba teas · Artisan frappes · Fresh-baked delights<br />
-          Open 11am — 10:45pm daily
+          Specialty espresso · Craft cocktails · Artisanal cuisine<br />
+          Open 9am — 11:45pm daily
         </p>
 
         <div className="hero__actions">

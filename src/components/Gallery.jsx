@@ -2,15 +2,12 @@ import { useEffect, useRef, useState, useCallback } from 'react';
 import { useScrollReveal } from '../hooks/useParallax';
 
 const galleryItems = [
-  { src: '/images/zomato_img_2.webp', label: 'Terrace Vibes' },
-  { src: '/images/zomato_img_4.webp', label: 'Cozy Interiors' },
-  { src: '/images/zomato_img_3.webp', label: 'Aesthetic Corners' },
-  { src: '/images/zomato_img_6.webp', label: 'Bubble Tea Bar' },
-  { src: '/images/zomato_img_5.webp', label: 'Handcrafted Boba' },
-  { src: '/images/zomato_img_7.webp', label: 'Fresh Brewed' },
-  { src: '/images/zomato_img_8.webp', label: 'Gourmet Delights' },
-  { src: '/images/zomato_img_9.webp', label: 'Cafe Ambiance' },
-  { src: '/images/zomato_img_1.webp', label: 'Signature Drinks' },
+  { src: '/images/carbon_1.jpg', label: 'Café Vibes' },
+  { src: '/images/carbon_2.jpg', label: 'Moody Interiors' },
+  { src: '/images/carbon_3.jpg', label: 'Craft Cocktails' },
+  { src: '/images/carbon_4.jpg', label: 'Artisan Brews' },
+  { src: '/images/carbon_1.jpg', label: 'Evening Ambiance' },
+  { src: '/images/carbon_2.jpg', label: 'Industrial Chic' },
 ];
 
 function GalleryCard({ item, index, parentVisible }) {
@@ -74,7 +71,7 @@ export default function Gallery() {
         >
           <span className="section-label">Gallery</span>
           <h2 className="section-title">
-            A Glimpse into <em>Bubblier</em>
+            A Glimpse into <em>Carbon</em>
           </h2>
           <p style={{
             color: 'var(--text-muted)',
@@ -84,7 +81,7 @@ export default function Gallery() {
             margin: '0 auto',
             lineHeight: 1.8
           }}>
-            Every corner tells a story. Every cup is crafted with love.
+            Dark corners, warm lights, and the aroma of freshly brewed coffee.
           </p>
         </div>
 

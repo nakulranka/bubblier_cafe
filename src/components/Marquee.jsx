@@ -1,14 +1,14 @@
 export default function Marquee() {
   const items = [
-    'bubblier',
-    'Bubble Tea',
-    'Boba',
-    'Milk Tea',
-    'Frappes',
-    'Croissants',
-    'Bagels',
-    'Pancakes',
-    'Matcha',
+    'Carbon',
+    'Espresso',
+    'Cold Brew',
+    'Cocktails',
+    'Italian',
+    'Bakery',
+    'Latte Art',
+    'Continental',
+    'Mocktails',
     'Jaipur',
   ];
 

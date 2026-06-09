@@ -30,15 +30,15 @@ function App() {
       <Marquee />
       <About />
       <ParallaxBanner
-        image="/images/zomato_img_2.webp"
-        quote="Life is too short for bad tea."
-        author="bubblier"
+        image="/images/carbon_1.jpg"
+        quote="Life begins after coffee."
+        author="Carbon"
       />
       <Gallery />
       <ParallaxBanner
-        image="/images/zomato_img_8.webp"
-        quote="Every sip tells a story."
-        author="bubblier"
+        image="/images/carbon_2.jpg"
+        quote="Every cup tells a story."
+        author="Carbon"
       />
       <Testimonials />
       <Visit />

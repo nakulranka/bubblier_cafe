@@ -21,10 +21,10 @@ export default function Visit() {
           <div className="visit__detail">
             <span className="visit__detail-label">Address</span>
             <span className="visit__detail-value">
-              Corner Plot, Terrace Floor,<br />
-              C Block, Navajyoti Building,<br />
-              Amrapali Circle, Vaishali Nagar,<br />
-              Jaipur, Rajasthan 302021
+              F-6A, Ground Floor,<br />
+              Amir Manzil, Ramesh Marg,<br />
+              C Scheme, Jaipur,<br />
+              Rajasthan 302001
             </span>
           </div>
 
@@ -32,21 +32,22 @@ export default function Visit() {
             <span className="visit__detail-label">Hours</span>
             <span className="visit__detail-value">
               Monday — Sunday<br />
-              11:00 AM — 10:45 PM
+              9:00 AM — 11:45 PM
             </span>
           </div>
 
           <div className="visit__detail">
             <span className="visit__detail-label">Contact</span>
             <span className="visit__detail-value">
-              +91 96100 35544
+              +91 73000 03836<br />
+              +91 91404 82963
             </span>
           </div>
 
           <div className="visit__detail">
             <span className="visit__detail-label">Cost for Two</span>
             <span className="visit__detail-value">
-              ₹800 approximately
+              ₹1,500 approximately (without alcohol)
             </span>
           </div>
 
@@ -58,13 +59,13 @@ export default function Visit() {
           </div>
 
           <a
-            href="https://www.zomato.com/jaipur/bubblier-vaishali-nagar"
+            href="https://www.zomato.com/jaipur/carbon-c-scheme"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn--dark"
             style={{ width: 'fit-content', marginTop: '0.5rem' }}
           >
-            Order on Zomato →
+            View on Zomato →
           </a>
         </div>
 
@@ -73,11 +74,11 @@ export default function Visit() {
           className={`visit__map reveal-right ${mapVis ? 'visible' : ''}`}
         >
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.5!2d75.7432158!3d26.9119467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db3f8a0a01a9b%3A0x5f47f33e4f04b6e5!2sBubblier!5e0!3m2!1sen!2sin!4v1"
+            src="https://maps.google.com/maps?q=Carbon,+F-6A,+Amir+Manzil,+Ramesh+Marg,+C+Scheme,+Jaipur,+Rajasthan&t=&z=16&ie=UTF8&iwloc=&output=embed"
             allowFullScreen=""
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Bubblier Location — Vaishali Nagar, Jaipur"
+            title="Carbon Location — C Scheme, Jaipur"
           ></iframe>
         </div>
       </div>

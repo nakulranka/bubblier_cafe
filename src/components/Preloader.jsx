@@ -18,7 +18,7 @@ export default function Preloader() {
   return (
     <div className={`preloader ${hidden ? 'hidden' : ''}`}>
       <div className="preloader__logo">
-        bubblier<span className="preloader__dot"></span>
+        CARBON<span className="preloader__dot"></span>
       </div>
       <div className="preloader__bar">
         <div className="preloader__bar-fill" style={{ width: `${progress}%` }} />
